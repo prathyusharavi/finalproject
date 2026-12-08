@@ -1,4 +1,3 @@
-# finalproject
 # GeoColor AI: Physics-Guided SAR-to-Optical Colorization
 
 [![CI](https://github.com/Gedipudidarshani/GeoColor-AI-SAR-Colorization/actions/workflows/ci.yml/badge.svg)](https://github.com/Gedipudidarshani/GeoColor-AI-SAR-Colorization/actions/workflows/ci.yml)
@@ -509,8 +508,9 @@ The full bibliography is in [`paper/refs.bib`](paper/refs.bib).
 ---
 
 ## 👥 Team
-* **Yenuganti Prathyusha**, Artificial Intelligence & Machine Learning
+
 * **Gedipudi Darshani**, Artificial Intelligence & Data Science
+* **Yenuganti Prathyusha**, Artificial Intelligence & Machine Learning
 * **P Keerthana**, Artificial Intelligence & Machine Learning
 
 **Mentors:** Selvanayaki S · Dr. K. Micheal Mahesh · Kolli Amos Daniel
