@@ -509,8 +509,8 @@ The full bibliography is in [`paper/refs.bib`](paper/refs.bib).
 
 ## 👥 Team
 
-* **Gedipudi Darshani**, Artificial Intelligence & Data Science
 * **Yenuganti Prathyusha**, Artificial Intelligence & Machine Learning
+* **Gedipudi Darshani**, Artificial Intelligence & Data Science
 * **P Keerthana**, Artificial Intelligence & Machine Learning
 
 **Mentors:** Selvanayaki S · Dr. K. Micheal Mahesh · Kolli Amos Daniel
